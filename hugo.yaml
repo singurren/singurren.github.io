@@ -1,12 +1,13 @@
-baseURL: https://example.org/
-languageCode: en-us
-title: My New Hugo Site
-theme: "PaperMod"
-# 替换为你打算用的域名，这一步非常重要，否则CSS和JS会加载失败
 baseURL: "https://singurren.github.io/"
 languageCode: "zh-cn"
 title: "Singurren's Blog"
 theme: "PaperMod"
 
-# PaperMod 推荐配置，防止部署时构建失败
+# 修正过期的 paginate
+pagination:
+  pagerSize: 10
+
 enableGitInfo: true
+
+# 如果你需要中文搜索和字数统计，建议加上这个
+hasCJKLanguage: true
