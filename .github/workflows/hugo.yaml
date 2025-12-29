@@ -30,7 +30,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      HUGO_VERSION: 0.128.0 # 建议保持较新版本
+      HUGO_VERSION: 0.148.0 # 建议保持较新版本
     steps:
       - name: Install Hugo CLI
         run: |
